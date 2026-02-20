@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  react-app:
+    build: .
+    container_name: react_app
+    ports:
+      - "3001:80"
+    restart: unless-stopped
